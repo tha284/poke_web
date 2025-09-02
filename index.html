@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex Web</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="./7.png" alt="Logo Pokémon" class="header-logo">
+            <input type="text" id="searchInput" placeholder="O que você está procurando?">
+        </header>
+        <main id="pokemonList" class="pokemon-grid">
+            <div id="loading" class="loading">
+                <div class="spinner"></div>
+                <span>Carregando Pokédex...</span>
+            </div>
+        </main>
+    </div>
+
+    <div id="detailsModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <div id="modalDetailsContainer" class="modal-details-container">
+            </div>
+        </div>
+    </div>
+
+    <div id="statModal" class="stat-modal">
+        <div class="stat-modal-content">
+            <span class="stat-modal-close-button">&times;</span>
+            <h3 id="statName"></h3>
+            <p id="statMeaning"></p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
